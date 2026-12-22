@@ -1,559 +1,68 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="id">
 <head>
-    
-    
-    <meta name="google-site-verification" content="eqps-Og-i0fGQwM8ykj8Mn_d2SD6pLFkIebOBUIKeF8" />
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>J19 Omah Ngemie'l - Premium Homemade Culinary Experience</title>
-    <!-- Google Fonts untuk font rekomendasi Playfair Display & Poppins -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
-    
-    <style>
-        /* Variabel Warna J19 Omah Ngemie'l */
-        :root {
-            --tosca-premium: #008080;
-            --tosca-dark: #0b1d1d;
-            --tosca-light: #123a3a;
-            --hitam-elegan: #050e0e;
-            --putih-clean: #ffffff;
-            --gold-soft: #d4af37;
-            --cream-beige: #f5f2eb;
-            --text-muted: #b0c4c4;
-        }
-
-        *, *::before, *::after {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-        }
-        
-        body {
-            font-family: 'Poppins', sans-serif;
-            background-color: var(--tosca-dark);
-            color: var(--putih-clean);
-            line-height: 1.6;
-            overflow-x: hidden;
-        }
-
-        /* Tipografi Judul */
-        h1, h2, h3, .brand-title {
-            font-family: 'Playfair Display', serif;
-            font-weight: 700;
-            color: var(--gold-soft);
-        }
-
-        .container {
-            max-width: 1100px;
-            margin: 0 auto;
-            padding: 40px 20px;
-        }
-
-        /* --- HERO SECTION --- */
-        .hero {
-            text-align: center;
-            padding: 120px 20px;
-            background: linear-gradient(135deg, var(--tosca-dark) 0%, var(--tosca-light) 100%);
-            border-bottom: 3px solid var(--gold-soft);
-            position: relative;
-        }
-
-        .hero .brand-title {
-            font-size: 1.3rem;
-            letter-spacing: 5px;
-            margin-bottom: 12px;
-            text-transform: uppercase;
-        }
-
-        .hero h1 {
-            font-size: 3.5rem;
-            line-height: 1.2;
-            margin-bottom: 8px;
-            color: var(--putih-clean);
-        }
-
-        .hero h1 span {
-            color: var(--gold-soft);
-        }
-
-        .hero .tagline {
-            font-size: 1.4rem;
-            font-style: italic;
-            color: var(--cream-beige);
-            margin-bottom: 35px;
-        }
-
-        .hero p {
-            font-size: 1.15rem;
-            color: var(--text-muted);
-            max-width: 750px;
-            margin: 0 auto 40px auto;
-        }
-
-        /* Tombol Aksi (CTA) */
-        .btn-group {
-            display: flex;
-            justify-content: center;
-            gap: 15px;
-            flex-wrap: wrap;
-        }
-
-        .btn {
-            display: inline-block;
-            background-color: var(--gold-soft);
-            color: var(--tosca-dark);
-            padding: 15px 35px;
-            font-weight: 700;
-            text-decoration: none;
-            border-radius: 4px;
-            font-size: 0.95rem;
-            text-transform: uppercase;
-            letter-spacing: 1px;
-            transition: all 0.3s ease;
-            border: 2px solid var(--gold-soft);
-        }
-
-        .btn:hover {
-            background-color: transparent;
-            color: var(--gold-soft);
-            transform: translateY(-3px);
-            box-shadow: 0 5px 15px rgba(212, 175, 55, 0.3);
-        }
-
-        .btn-secondary {
-            background-color: transparent;
-            color: var(--gold-soft);
-            border: 2px solid var(--gold-soft);
-        }
-
-        .btn-secondary:hover {
-            background-color: var(--gold-soft);
-            color: var(--tosca-dark);
-        }
-
-        /* --- SECTION FORMATTING --- */
-        .section-header {
-            text-align: center;
-            margin-bottom: 50px;
-        }
-
-        .section-title {
-            font-size: 2.6rem;
-            margin-bottom: 10px;
-            position: relative;
-            display: inline-block;
-        }
-
-        .section-title::after {
-            content: '';
-            display: block;
-            width: 80px;
-            height: 3px;
-            background-color: var(--gold-soft);
-            margin: 15px auto 0 auto;
-        }
-
-        .section-subtitle {
-            color: var(--text-muted);
-            font-size: 1.1rem;
-        }
-
-        /* Grid Sistem Menu */
-        .grid-menu {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-            gap: 30px;
-            margin-bottom: 60px;
-        }
-
-        .menu-item {
-            background-color: var(--tosca-light);
-            border: 1px solid rgba(212, 175, 55, 0.15);
-            border-radius: 8px;
-            padding: 35px;
-            text-align: center;
-            transition: all 0.3s ease;
-            display: flex;
-            flex-direction: column;
-            justify-content: space-between;
-        }
-
-        .menu-item:hover {
-            transform: translateY(-5px);
-            border-color: var(--gold-soft);
-            box-shadow: 0 10px 25px rgba(0,0,0,0.4);
-        }
-
-        .menu-item-content h3 {
-            font-size: 1.6rem;
-            color: var(--putih-clean);
-            margin-bottom: 15px;
-        }
-
-        .menu-item-content p {
-            font-size: 0.95rem;
-            color: var(--text-muted);
-            margin-bottom: 20px;
-        }
-
-        .menu-badge {
-            display: inline-block;
-            background-color: rgba(212, 175, 55, 0.1);
-            color: var(--gold-soft);
-            padding: 5px 15px;
-            border-radius: 20px;
-            font-size: 0.8rem;
-            font-weight: 600;
-            text-transform: uppercase;
-            letter-spacing: 0.5px;
-            border: 1px solid rgba(212, 175, 55, 0.3);
-            margin-top: auto;
-            align-self: center;
-        }
-
-        /* --- KEUNGGULAN SECTION --- */
-        .why-choose-us {
-            background: linear-gradient(135deg, var(--tosca-light) 0%, rgba(5, 14, 14, 0.8) 100%);
-            border-left: 5px solid var(--gold-soft);
-            padding: 45px;
-            border-radius: 0 12px 12px 0;
-            margin: 70px 0;
-            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
-        }
-
-        .why-choose-us h3 {
-            color: var(--gold-soft);
-            font-size: 1.9rem;
-            margin-bottom: 25px;
-        }
-
-        .features-list {
-            list-style: none;
-        }
-
-        .features-list li {
-            font-size: 1.05rem;
-            margin-bottom: 18px;
-            padding-left: 35px;
-            position: relative;
-            color: var(--cream-beige);
-        }
-
-        .features-list li::before {
-            content: '✨';
-            position: absolute;
-            left: 0;
-            top: 0;
-        }
-
-        /* --- QR CODE BANNER --- */
-        .qr-section {
-            background: linear-gradient(135deg, var(--tosca-light) 0%, var(--tosca-dark) 100%);
-            border: 2px dashed var(--gold-soft);
-            border-radius: 16px;
-            padding: 60px 30px;
-            text-align: center;
-            margin: 70px 0;
-        }
-
-        .qr-container {
-            width: 220px;
-            height: 220px;
-            background-color: var(--putih-clean);
-            margin: 35px auto;
-            border-radius: 12px;
-            padding: 12px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            box-shadow: 0 10px 20px rgba(0,0,0,0.5);
-            transition: transform 0.3s ease;
-        }
-
-        .qr-container:hover {
-            transform: scale(1.05);
-        }
-
-        .qr-image {
-            max-width: 100%;
-            max-height: 100%;
-            display: block;
-            border-radius: 6px;
-        }
-
-        .qr-features {
-            display: flex;
-            justify-content: center;
-            gap: 25px;
-            flex-wrap: wrap;
-            margin-top: 25px;
-            font-weight: 600;
-            color: var(--gold-soft);
-            font-size: 0.95rem;
-        }
-
-        /* --- TESTIMONI SECTION --- */
-        .grid-testimonial {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-            gap: 25px;
-            margin-top: 40px;
-        }
-
-        .testimonial-card {
-            background-color: rgba(5, 14, 14, 0.6);
-            padding: 35px;
-            border-radius: 8px;
-            font-style: italic;
-            border-top: 3px solid var(--gold-soft);
-            position: relative;
-            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
-        }
-
-        .stars {
-            color: var(--gold-soft);
-            margin-bottom: 15px;
-            font-style: normal;
-            font-size: 1.1rem;
-        }
-
-        /* --- FOOTER --- */
-        footer {
-            background-color: var(--hitam-elegan);
-            text-align: center;
-            padding: 70px 20px 40px 20px;
-            border-top: 1px solid rgba(26, 83, 83, 0.5);
-            margin-top: 90px;
-        }
-
-        footer h4 {
-            font-size: 2rem;
-            margin-bottom: 10px;
-        }
-
-        footer .footer-tagline {
-            font-style: italic;
-            color: var(--text-muted);
-            margin-bottom: 35px;
-            font-family: 'Playfair Display', serif;
-        }
-
-        .social-links {
-            margin-bottom: 45px;
-            display: flex;
-            justify-content: center;
-            gap: 25px;
-            flex-wrap: wrap;
-        }
-
-        .social-links a {
-            color: var(--putih-clean);
-            text-decoration: none;
-            font-size: 1rem;
-            transition: color 0.3s ease, transform 0.3s ease;
-            font-weight: 500;
-        }
-
-        .social-links a:hover {
-            color: var(--gold-soft);
-            transform: translateY(-2px);
-        }
-
-        footer .copyright {
-            font-size: 0.85rem;
-            color: rgba(128, 160, 160, 0.4);
-            margin-top: 10px;
-        }
-
-        /* Responsivitas Layar Kecil */
-        @media (max-width: 768px) {
-            .hero h1 { font-size: 2.4rem; }
-            .section-title { font-size: 2.1rem; }
-            .btn-group { flex-direction: column; align-items: stretch; }
-            .btn { text-align: center; }
-            .why-choose-us { padding: 30px 20px; }
-        }
-    </style>
-</head>
-<body>
-
-    <!-- HERO SECTION -->
-    <header class="hero">
-        <div class="brand-title">J19 Omah Ngemie'l</div>
-        <h1>Premium <span>Homemade</span> Culinary</h1>
-        <div class="tagline">Rasa Premium, Bikin Nagih</div>
-        <p>Mie Ayam Premium pilihan dengan perpaduan cita rasa gurih khas, topping ayam melimpah, chili oil signature yang menawan, serta dibungkus rapi dalam packaging estetik & modern.</p>
-        
-        <div class="btn-group">
-            <a href="https://santi-11041.myr.id/lp/santi-11041-stellar-diamond-8273/" target="_blank" class="btn">Kunjungi Store Utama</a>
-            <a href="https://s.id/J19omahngemiel" target="_blank" class="btn btn-secondary">Hubungi Info Center</a>
-        </div>
-    </header>
-
-    <div class="container">
-
-        <!-- SIGNATURE MENU SECTION -->
-        <section id="menu" style="scroll-margin-top: 40px;">
-            <div class="section-header">
-                <h2 class="section-title">Signature Menu</h2>
-                <p class="section-subtitle">Pengalaman kuliner homemade kelas premium favorit semua kalangan</p>
-            </div>
-            
-            <div class="grid-menu">
-                <div class="menu-item">
-                    <div class="menu-item-content">
-                        <h3>Mie Ayam Chili Oil</h3>
-                        <p>Sensasi pedas dan gurih autentik racikan rahasia khas J19, disajikan bersama siraman aroma chili oil premium.</p>
-                    </div>
-                    <span class="menu-badge">Authentic Taste</span>
-                </div>
-                <div class="menu-item">
-                    <div class="menu-item-content">
-                        <h3>Mie Ayam Pelangi 🌈</h3>
-                        <p>Kreasi mie warna-warni estetik yang diproses secara alami. Sehat, lezat, dan menjadi andalan anak-anak serta keluarga.</p>
-                    </div>
-                    <span class="menu-badge">Family Favorite</span>
-                </div>
-                <div class="menu-item">
-                    <div class="menu-item-content">
-                        <h3>Sagoo Mie</h3>
-                        <p>Menyajikan mie bertekstur kenyal premium khas yang dipadukan sempurna dengan limpahan topping istimewa.</p>
-                    </div>
-                    <span class="menu-badge">Premium Texture</span>
-                </div>
-            </div>
-        </section>
-
-        <!-- COMPLEMENTARY PRODUCTS SECTION -->
-        <section>
-            <div class="section-header">
-                <h2 class="section-title">Product Signature J19</h2>
-                <p class="section-subtitle">Variasi menu pelengkap, pelengkap rasa, dan camilan harian</p>
-            </div>
-            
-            <div class="grid-menu">
-                <div class="menu-item">
-                    <div class="menu-item-content">
-                        <h3>Dimsum Homemade</h3>
-                        <p>Camilan dimsum premium bertekstur padat yang dipadukan dengan 3 varian saus premium: Chili Oil, Cuko Pempek, & Saus Sambal.</p>
-                    </div>
-                    <span class="menu-badge">Homemade</span>
-                </div>
-                <div class="menu-item">
-                    <div class="menu-item-content">
-                        <h3>Chili Oil Signature</h3>
-                        <p>Rasa pedas gurih autentik khas J19. Diracik khusus dari bahan pilihan untuk memperkaya cita rasa hidangan Anda.</p>
-                    </div>
-                    <span class="menu-badge">Best Seller</span>
-                </div>
-                <div class="menu-item">
-                    <div class="menu-item-content">
-                        <h3>Seasoning Oil</h3>
-                        <p>Minyak bumbu premium dengan aroma wangi yang khas untuk menghadirkan kelezatan masakan restoran di rumah Anda.</p>
-                    </div>
-                    <span class="menu-badge">Secret Recipe</span>
-                </div>
-                <div class="menu-item">
-                    <div class="menu-item-content">
-                        <h3>Juicy Chicken</h3>
-                        <p>Topping ayam gurih dengan potongan tebal yang empuk dan bumbu meresap sempurna khas J19.</p>
-                    </div>
-                    <span class="menu-badge">Extra Topping</span>
-                </div>
-                <div class="menu-item">
-                    <div class="menu-item-content">
-                        <h3>Kentang Mustofa</h3>
-                        <p>Olahan stik kentang super garing nan renyah premium dengan perpaduan seimbang rasa manis dan gurih.</p>
-                    </div>
-                    <span class="menu-badge">Crispy Snack</span>
-                </div>
-                <div class="menu-item">
-                    <div class="menu-item-content">
-                        <h3>Kering Tempe Teri Kacang</h3>
-                        <p>Camilan dan lauk pelengkap homemade favorit pelanggan yang renyah dengan teri dan kacang tanah gurih.</p>
-                    </div>
-                    <span class="menu-badge">Traditional Premium</span>
-                </div>
-            </div>
-        </section>
-
-        <!-- WHY CHOOSE US BRANDING SECTION -->
-        <section class="why-choose-us">
-            <h3>Mengapa Memilih J19 Omah Ngemie'l?</h3>
-            <ul class="features-list">
-                <li><strong>Homemade Premium Quality:</strong> Seluruh menu diproduksi higienis mengandalkan bahan segar bermutu tinggi.</li>
-                <li><strong>Rasa Autentik Khas J19:</strong> Kelezatan orisinal dari kombinasi racikan rempah khas dan chili oil premium.</li>
-                <li><strong>Packaging Estetik & Modern:</strong> Dikemas aman dan elegan menggunakan stoples kotak, bowl kraft, maupun sachet foil premium.</li>
-                <li><strong>Frozen & Ready to Eat:</strong> Sangat praktis disajikan kapan saja, tersedia baik dalam bentuk beku maupun siap santap.</li>
-                <li><strong>Bahan Pilihan Berkualitas:</strong> Hanya menggunakan bahan alami pilihan tanpa pengawet berbahaya untuk menjaga cita rasa keluarga.</li>
-                <li><strong>Cocok untuk Keluarga & Hampers:</strong> Estetika kemasan menjadikannya pilihan hadiah premium terbaik bagi relasi atau keluarga Anda.</li>
-            </ul>
-        </section>
-
-        <!-- INTEGRATED S.ID QR BANNER SECTION -->
-        <section class="qr-section">
-            <h2 class="brand-title" style="font-size: 1.9rem;">SCAN QR UNTUK ORDER & MENU</h2>
-            <p style="color: var(--text-muted); font-size: 1rem; max-width: 650px; margin: 10px auto 0 auto;">Pindai kode QR barcode di bawah atau klik langsung gambarnya untuk terhubung dengan info center s.id resmi kami.</p>
-            
-            <!-- Memasang link s.id pada gambar QR Code -->
-            <a href="https://s.id/J19omahngemiel" target="_blank" style="display: inline-block; text-decoration: none;">
-                <div class="qr-container">
-                    <img src="1001008459.jpg" alt="QR Code J19 Omah Ngemie'l" class="qr-image">
-                </div>
-            </a>
-            
-            <div class="qr-features">
-                <span>✔ Menu Lengkap</span>
-                <span>✔ Promo Terbaru</span>
-                <span>✔ WhatsApp Order</span>
-                <span>✔ Review Pelanggan</span>
-                <span>✔ Lokasi Usaha</span>
-            </div>
-        </section>
-
-        <!-- CUSTOMER TESTIMONIALS SECTION -->
-        <section>
-            <div class="section-header">
-                <h2 class="section-title">Testimoni Pelanggan</h2>
-                <p class="section-subtitle">Apa kata penikmat setia kelezatan premium J19 Omah Ngemie'l?</p>
-            </div>
-            
-            <div class="grid-testimonial">
-                <div class="testimonial-card">
-                    <div class="stars">⭐⭐⭐⭐⭐</div>
-                    "Chili oil-nya bener-bener juara dan nagih banget! Pedas gurihnya pas, aromanya khas premium beda kelas dari yang lain."
-                </div>
-                <div class="testimonial-card">
-                    <div class="stars">⭐⭐⭐⭐⭐</div>
-                    "Jatuh cinta sama packaging-nya yang mewah. Saat paket makanan sampai di rumah tetap cantik, rapi, dan rasanya terjaga."
-                </div>
-                <div class="testimonial-card">
-                    <div class="stars">⭐⭐⭐⭐⭐</div>
-                    "Sudah jadi menu langganan wajib keluarga tiap minggu. Anak-anak lahap sekali makan Mie Ayam Pelangi karena warnanya alami."
-                </div>
-            </div>
-        </section>
-
-    </div>
-
-    <!-- FOOTER SECTION -->
-    <footer>
-        <h4>J19 Omah Ngemie'l</h4>
-        <p class="footer-tagline">Premium Homemade Culinary Experience</p>
-        
-        <div class="social-links">
-            <a href="https://santi-11041.myr.id/lp/santi-11041-stellar-diamond-8273/" target="_blank">Online Store Utama</a>
-            <a href="https://s.id/J19omahngemiel" target="_blank">Info Center S.id</a>
-            <a href="#" target="_blank">Instagram</a>
-            <a href="#" target="_blank">TikTok</a>
-        </div>
-        
-        <p class="copyright">&copy; 2026 J19 Omah Ngemie'l. All Rights Reserved. Crafted for Elegant Food Experience.</p>
-    </footer>
-
-</body>
-    </html>
-    
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b2524">
+<meta name="description" content="Katalog menu dan camilan homemade J19 Omah Ngemie’l. Mie ayam, chili oil, camilan tradisional dengan sentuhan cita rasa kekinian. Pesan melalui WhatsApp.">
+<title>Katalog & Harga | J19 Omah Ngemie’l</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{--teal:#18b7a0;--deep:#092725;--deep2:#103b37;--navy:#0f172a;--gold:#d4af37;--cream:#f7f5ef;--muted:#b8cbc6;--white:#fff;--line:rgba(212,175,55,.2)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--deep);color:var(--white);font-family:'DM Sans',sans-serif;line-height:1.6}a{color:inherit}.wrap{width:min(1120px,calc(100% - 36px));margin:auto}
+header{background:radial-gradient(circle at 80% 10%,#1a5149 0,transparent 38%),linear-gradient(135deg,#071d1c,#103b37);border-bottom:1px solid var(--line)}
+.topbar{display:flex;align-items:center;justify-content:space-between;padding:16px 0}.brand{display:flex;align-items:center;gap:12px;text-decoration:none}.brand img{width:56px;height:56px;object-fit:contain;background:#fff;border-radius:50%;padding:4px}.brand strong{font-family:'Playfair Display',serif;color:var(--gold);font-size:1.05rem;letter-spacing:1.5px}.nav{display:flex;gap:22px;align-items:center}.nav a{text-decoration:none;color:#e4eeeb;font-size:.92rem}.nav a:hover{color:var(--gold)}
+.hero{padding:66px 0 72px;text-align:center}.eyebrow{color:var(--gold);letter-spacing:4px;text-transform:uppercase;font-weight:700;font-size:.82rem}.hero h1{font:700 clamp(2.5rem,7vw,4.6rem)/1.1 'Playfair Display',serif;margin:14px 0}.hero h1 span{color:var(--gold)}.hero p{max-width:720px;margin:18px auto 28px;color:var(--muted);font-size:1.05rem}.actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}.btn{display:inline-flex;justify-content:center;align-items:center;text-decoration:none;padding:13px 22px;border-radius:8px;background:var(--gold);color:#142b28;font-weight:700;border:1px solid var(--gold)}.btn.outline{background:transparent;color:var(--gold)}
+main{padding:54px 0}.intro{text-align:center;margin-bottom:28px}.intro h2{font:700 clamp(1.8rem,4vw,2.6rem) 'Playfair Display',serif;margin:0 0 8px}.intro p{color:var(--muted);margin:0}.filters{display:flex;gap:9px;justify-content:center;flex-wrap:wrap;margin:28px 0 18px}.filter{border:1px solid var(--line);background:#103b37;color:#dce9e5;border-radius:999px;padding:9px 16px;font:600 .9rem 'DM Sans';cursor:pointer}.filter.active,.filter:hover{background:var(--gold);color:#102a27;border-color:var(--gold)}.search{display:block;width:min(440px,100%);margin:0 auto 30px;padding:13px 16px;border:1px solid var(--line);border-radius:10px;background:#08201f;color:white;font:inherit;outline:none}.search:focus{border-color:var(--gold)}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.card{overflow:hidden;border:1px solid var(--line);border-radius:15px;background:linear-gradient(160deg,#16433e,#0e302d);display:flex;flex-direction:column;min-width:0;transition:.2s}.card:hover{transform:translateY(-4px);border-color:var(--gold)}.photo{height:190px;background:#0a2422;display:flex;align-items:center;justify-content:center}.photo img{width:100%;height:100%;object-fit:cover}.placeholder{color:#8eaaa3;font-size:.9rem}.body{padding:17px;display:flex;flex-direction:column;flex:1}.category{font-size:.72rem;text-transform:uppercase;letter-spacing:1.2px;color:var(--teal);font-weight:700}.body h3{font:700 1.2rem 'Playfair Display',serif;margin:5px 0 7px}.desc{font-size:.88rem;color:#bfd0cb;margin:0 0 14px;flex:1}.price{font-size:1.08rem;font-weight:700;color:var(--gold);margin-bottom:13px}.price small{font-size:.76rem;color:#a9c0b9;font-weight:400}.order{display:block;text-align:center;text-decoration:none;padding:10px 12px;border-radius:8px;background:rgba(24,183,160,.14);border:1px solid rgba(24,183,160,.5);color:#8de5d6;font-weight:700;font-size:.88rem}.order:hover{background:var(--teal);color:#052522}.empty{display:none;text-align:center;color:var(--muted);padding:35px}
+.note{margin:38px 0 0;padding:18px 20px;border-left:3px solid var(--gold);background:#103b37;color:#c6d8d2;border-radius:0 10px 10px 0;font-size:.88rem}.story{margin-top:64px;text-align:center;padding:42px 24px;border:1px solid var(--line);border-radius:18px;background:linear-gradient(135deg,#103b37,#092725)}.story h2{font:700 2rem 'Playfair Display',serif;color:var(--gold);margin:0 0 10px}.story p{max-width:700px;margin:0 auto;color:var(--muted)}footer{background:#061715;padding:34px 0;text-align:center;border-top:1px solid var(--line)}footer strong{font:700 1.35rem 'Playfair Display',serif;color:var(--gold)}footer p{color:#9fb5ae;font-size:.88rem;margin:8px 0}footer a{color:var(--teal);text-decoration:none}
+@media(max-width:850px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.nav{gap:12px}.nav a{font-size:.82rem}}@media(max-width:560px){.wrap{width:min(100% - 28px,1120px)}.topbar{align-items:flex-start}.nav{display:none}.hero{padding:52px 0 58px}.hero p{font-size:.96rem}.grid{grid-template-columns:1fr 1fr;gap:11px}.photo{height:132px}.body{padding:12px}.body h3{font-size:1rem}.desc{font-size:.8rem}.price{font-size:.95rem}.order{font-size:.78rem;padding:9px 6px}.filter{font-size:.8rem;padding:8px 12px}}@media(max-width:370px){.grid{grid-template-columns:1fr}.photo{height:190px}}
+</style></head><body>
+<header><div class="wrap"><div class="topbar"><a class="brand" href="#home"><img src="assets/logo.png" alt="Logo J19 Omah Ngemie’l"><strong>J19 OMAH NGEMIE’L</strong></a><nav class="nav"><a href="#katalog">Katalog</a><a href="#tentang">Tentang J19</a><a href="https://s.id/J19omahngemiel" target="_blank" rel="noopener">Info Center</a></nav></div>
+<section class="hero" id="home"><div class="eyebrow">Kuliner Homemade Premium</div><h1>Merawat Tradisi,<br><span>Meracik Inovasi</span></h1><p>Menghadirkan kualitas dan cita rasa kuliner lokal dengan sentuhan kekinian. Temukan mie ayam, chili oil, dan camilan pilihan khas J19.</p><div class="actions"><a class="btn" href="#katalog">Lihat Katalog & Harga</a><a class="btn outline" href="https://wa.me/6285287214070?text=Halo%20J19%20Omah%20Ngemie%E2%80%99l%2C%20saya%20ingin%20bertanya%20tentang%20produk." target="_blank" rel="noopener">Pesan via WhatsApp</a></div></section></div></header>
+<main class="wrap" id="katalog"><div class="intro"><h2>Katalog Produk J19</h2><p>Pilihan menu dan camilan homemade — harga dalam Rupiah.</p></div>
+<div class="filters" role="group" aria-label="Filter kategori"><button class="filter active" data-filter="semua">Semua</button><button class="filter" data-filter="mie">Mie & Menu</button><button class="filter" data-filter="pelengkap">Chili Oil & Pelengkap</button><button class="filter" data-filter="snack">Camilan</button></div>
+<input class="search" id="search" type="search" placeholder="Cari produk, misalnya mie ayam atau ketapang…" aria-label="Cari produk">
+<div class="grid" id="productGrid">
+<!-- MIE & MENU -->
+<article class="card" data-category="mie" data-name="mie ayam chili oil"><div class="photo"><img src="assets/mie-chili-oil.jpg" alt="Mie ayam chili oil J19"></div><div class="body"><span class="category">Mie & Menu</span><h3>Mie Ayam Chili Oil</h3><p class="desc">Mie ayam dengan topping ayam gurih dan chili oil signature khas J19.</p><div class="price">Rp20.000 <small>/ porsi</small></div><a class="order" href="https://wa.me/6285287214070?text=Halo%20J19%2C%20saya%20pesan%20Mie%20Ayam%20Chili%20Oil." target="_blank" rel="noopener">Pesan produk</a></div></article>
+<article class="card" data-category="mie" data-name="mie ayam chili oil bakso pangsit"><div class="photo"><img src="assets/mie-premium.jpg" alt="Mie ayam topping"></div><div class="body"><span class="category">Mie & Menu</span><h3>Mie Ayam Chili Oil + Bakso/Pangsit</h3><p class="desc">Mie ayam chili oil dengan pilihan tambahan bakso atau pangsit.</p><div class="price">Rp23.000 <small>/ porsi</small></div><a class="order" href="https://wa.me/6285287214070?text=Halo%20J19%2C%20saya%20pesan%20Mie%20Ayam%20Chili%20Oil%20Bakso%2FPangsit." target="_blank" rel="noopener">Pesan produk</a></div></article>
+<article class="card" data-category="mie" data-name="mie ayam chili oil komplit bakso pangsit"><div class="photo"><img src="assets/mie-chili-oil.jpg" alt="Mie ayam chili oil komplit"></div><div class="body"><span class="category">Mie & Menu</span><h3>Mie Ayam Chili Oil Komplit</h3><p class="desc">Mie ayam chili oil dengan bakso dan pangsit.</p><div class="price">Rp26.000 <small>/ porsi</small></div><a class="order" href="https://wa.me/6285287214070?text=Halo%20J19%2C%20saya%20pesan%20Mie%20Ayam%20Chili%20Oil%20Komplit." target="_blank" rel="noopener">Pesan produk</a></div></article>
+<article class="card" data-category="mie" data-name="bihun ayam chili oil"><div class="photo"><div class="placeholder">Bihun Ayam</div></div><div class="body"><span class="category">Mie & Menu</span><h3>Bihun Ayam Chili Oil</h3><p class="desc">Bihun ayam dengan racikan bumbu dan chili oil khas J19.</p><div class="price">Rp20.000 <small>/ porsi</small></div><a class="order" href="https://wa.me/6285287214070?text=Halo%20J19%2C%20saya%20pesan%20Bihun%20Ayam%20Chili%20Oil." target="_blank" rel="noopener">Pesan produk</a></div></article>
+<article class="card" data-category="mie" data-name="bihun ayam bakso pangsit"><div class="photo"><div class="placeholder">Bihun Ayam</div></div><div class="body"><span class="category">Mie & Menu</span><h3>Bihun Ayam Bakso/Pangsit</h3><p class="desc">Bihun ayam dengan pilihan tambahan bakso atau pangsit.</p><div class="price">Rp23.000 <small>/ porsi</small></div><a class="order" href="https://wa.me/6285287214070?text=Halo%20J19%2C%20saya%20pesan%20Bihun%20Ayam%20Bakso%2FPangsit." target="_blank" rel="noopener">Pesan produk</a></div></article>
+<article class="card" data-category="mie" data-name="bihun ayam komplit bakso pangsit"><div class="photo"><div class="placeholder">Bihun Ayam</div></div><div class="body"><span class="category">Mie & Menu</span><h3>Bihun Ayam Komplit</h3><p class="desc">Bihun ayam dengan bakso dan pangsit.</p><div class="price">Rp25.000 <small>/ porsi</small></div><a class="order" href="https://wa.me/6285287214070?text=Halo%20J19%2C%20saya%20pesan%20Bihun%20Ayam%20Komplit." target="_blank" rel="noopener">Pesan produk</a></div></article>
+<article class="card" data-category="mie" data-name="kwetiau ayam"><div class="photo"><div class="placeholder">Kwetiau Ayam</div></div><div class="body"><span class="category">Mie & Menu</span><h3>Kwetiau Ayam</h3><p class="desc">Kwetiau dengan topping ayam dan bumbu gurih khas J19.</p><div class="price">Rp20.000 <small>/ porsi</small></div><a class="order" href="https://wa.me/6285287214070?text=Halo%20J19%2C%20saya%20pesan%20Kwetiau%20Ayam." target="_blank" rel="noopener">Pesan produk</a></div></article>
+<article class="card" data-category="mie" data-name="kwetiau ayam bakso pangsit"><div class="photo"><div class="placeholder">Kwetiau Ayam</div></div><div class="body"><span class="category">Mie & Menu</span><h3>Kwetiau Ayam Bakso/Pangsit</h3><p class="desc">Kwetiau ayam dengan pilihan tambahan bakso atau pangsit.</p><div class="price">Rp23.000 <small>/ porsi</small></div><a class="order" href="https://wa.me/6285287214070?text=Halo%20J19%2C%20saya%20pesan%20Kwetiau%20Ayam%20Bakso%2FPangsit." target="_blank" rel="noopener">Pesan produk</a></div></article>
+<article class="card" data-category="mie" data-name="kwetiau ayam komplit"><div class="photo"><div class="placeholder">Kwetiau Ayam</div></div><div class="body"><span class="category">Mie & Menu</span><h3>Kwetiau Ayam Komplit</h3><p class="desc">Kwetiau ayam dengan bakso dan pangsit.</p><div class="price">Rp25.000 <small>/ porsi</small></div><a class="order" href="https://wa.me/6285287214070?text=Halo%20J19%2C%20saya%20pesan%20Kwetiau%20Ayam%20Komplit." target="_blank" rel="noopener">Pesan produk</a></div></article>
+<article class="card" data-category="mie" data-name="mie ayam pelangi"><div class="photo"><img src="assets/mie-pelangi.jpg" alt="Mie ayam pelangi"></div><div class="body"><span class="category">Mie & Menu</span><h3>Mie Ayam Pelangi</h3><p class="desc">Mie warna-warni dengan tampilan menarik untuk keluarga.</p><div class="price">Rp20.000 <small>/ porsi</small></div><a class="order" href="https://wa.me/6285287214070?text=Halo%20J19%2C%20saya%20pesan%20Mie%20Ayam%20Pelangi." target="_blank" rel="noopener">Pesan produk</a></div></article>
+<article class="card" data-category="mie" data-name="mie ayam pelangi bakso pangsit"><div class="photo"><img src="assets/mie-pelangi.jpg" alt="Mie ayam pelangi"></div><div class="body"><span class="category">Mie & Menu</span><h3>Mie Ayam Pelangi Bakso/Pangsit</h3><p class="desc">Mie ayam pelangi dengan pilihan tambahan bakso atau pangsit.</p><div class="price">Rp28.000 <small>/ porsi</small></div><a class="order" href="https://wa.me/6285287214070?text=Halo%20J19%2C%20saya%20pesan%20Mie%20Ayam%20Pelangi%20Bakso%2FPangsit." target="_blank" rel="noopener">Pesan produk</a></div></article>
+<article class="card" data-category="mie" data-name="mie ayam yamin"><div class="photo"><img src="assets/mie-premium.jpg" alt="Mie ayam"></div><div class="body"><span class="category">Mie & Menu</span><h3>Mie Ayam Yamin</h3><p class="desc">Mie ayam dengan racikan bumbu yamin khas J19.</p><div class="price">Rp20.000 <small>/ porsi</small></div><a class="order" href="https://wa.me/6285287214070?text=Halo%20J19%2C%20saya%20pesan%20Mie%20Ayam%20Yamin." target="_blank" rel="noopener">Pesan produk</a></div></article>
+<article class="card" data-category="mie" data-name="sagoo mie"><div class="photo"><img src="assets/mie-premium.jpg" alt="Sagoo mie"></div><div class="body"><span class="category">Mie & Menu</span><h3>Sagoo Mie</h3><p class="desc">Mie bertekstur kenyal dengan racikan bumbu dan topping pilihan.</p><div class="price">Rp20.000 <small>/ porsi</small></div><a class="order" href="https://wa.me/6285287214070?text=Halo%20J19%2C%20saya%20pesan%20Sagoo%20Mie." target="_blank" rel="noopener">Pesan produk</a></div></article>
+<article class="card" data-category="mie" data-name="sagoo mie komplit"><div class="photo"><img src="assets/mie-premium.jpg" alt="Sagoo mie komplit"></div><div class="body"><span class="category">Mie & Menu</span><h3>Sagoo Mie Komplit</h3><p class="desc">Sagoo mie dengan topping komplit.</p><div class="price">Rp30.000 <small>/ porsi</small></div><a class="order" href="https://wa.me/6285287214070?text=Halo%20J19%2C%20saya%20pesan%20Sagoo%20Mie%20Komplit." target="_blank" rel="noopener">Pesan produk</a></div></article>
+<article class="card" data-category="mie" data-name="mie ayam mozarella"><div class="photo"><img src="assets/mie-chili-oil.jpg" alt="Mie ayam"></div><div class="body"><span class="category">Mie & Menu</span><h3>Mie Ayam Mozarella</h3><p class="desc">Mie ayam dengan tambahan keju mozarella.</p><div class="price">Rp25.000 <small>/ porsi</small></div><a class="order" href="https://wa.me/6285287214070?text=Halo%20J19%2C%20saya%20pesan%20Mie%20Ayam%20Mozarella." target="_blank" rel="noopener">Pesan produk</a></div></article>
+<article class="card" data-category="mie" data-name="mie ayam mozarella komplit"><div class="photo"><img src="assets/mie-chili-oil.jpg" alt="Mie ayam mozarella"></div><div class="body"><span class="category">Mie & Menu</span><h3>Mie Ayam Mozarella Komplit</h3><p class="desc">Mie ayam mozarella dengan topping komplit.</p><div class="price">Rp33.000 <small>/ porsi</small></div><a class="order" href="https://wa.me/6285287214070?text=Halo%20J19%2C%20saya%20pesan%20Mie%20Ayam%20Mozarella%20Komplit." target="_blank" rel="noopener">Pesan produk</a></div></article>
+<article class="card" data-category="mie" data-name="pangsit rebus chili oil"><div class="photo"><img src="assets/mie-chili-oil.jpg" alt="Pangsit chili oil"></div><div class="body"><span class="category">Mie & Menu</span><h3>Pangsit Rebus Chili Oil</h3><p class="desc">Pangsit lembut disajikan dengan chili oil signature.</p><div class="price">Rp20.000 <small>/ porsi</small></div><a class="order" href="https://wa.me/6285287214070?text=Halo%20J19%2C%20saya%20pesan%20Pangsit%20Rebus%20Chili%20Oil." target="_blank" rel="noopener">Pesan produk</a></div></article>
+<article class="card" data-category="mie" data-name="pangsit rebus mozarella"><div class="photo"><img src="assets/mie-chili-oil.jpg" alt="Pangsit mozarella"></div><div class="body"><span class="category">Mie & Menu</span><h3>Pangsit Rebus Mozarella</h3><p class="desc">Pangsit rebus dengan sentuhan keju mozarella.</p><div class="price">Rp25.000 <small>/ porsi</small></div><a class="order" href="https://wa.me/6285287214070?text=Halo%20J19%2C%20saya%20pesan%20Pangsit%20Rebus%20Mozarella." target="_blank" rel="noopener">Pesan produk</a></div></article>
+<!-- PELENGKAP -->
+<article class="card" data-category="pelengkap" data-name="chili oil 150 ml"><div class="photo"><img src="assets/mie-chili-oil.jpg" alt="Chili oil"></div><div class="body"><span class="category">Chili Oil & Pelengkap</span><h3>Chili Oil Signature</h3><p class="desc">Racikan pedas gurih khas J19. Netto 150 ml.</p><div class="price">Rp35.000 <small>/ botol</small></div><a class="order" href="https://wa.me/6285287214070?text=Halo%20J19%2C%20saya%20pesan%20Chili%20Oil%20150%20ml." target="_blank" rel="noopener">Pesan produk</a></div></article>
+<article class="card" data-category="pelengkap" data-name="seasoning oil 250 ml"><div class="photo"><div class="placeholder">Seasoning Oil</div></div><div class="body"><span class="category">Chili Oil & Pelengkap</span><h3>Seasoning Oil</h3><p class="desc">Minyak bumbu aromatik untuk memperkaya cita rasa. Netto 250 ml.</p><div class="price">Rp35.000 <small>/ botol</small></div><a class="order" href="https://wa.me/6285287214070?text=Halo%20J19%2C%20saya%20pesan%20Seasoning%20Oil%20250%20ml." target="_blank" rel="noopener">Pesan produk</a></div></article>
+<article class="card" data-category="pelengkap" data-name="juicy chicken topping 250 ml"><div class="photo"><img src="assets/mie-chili-oil.jpg" alt="Topping ayam"></div><div class="body"><span class="category">Chili Oil & Pelengkap</span><h3>Juicy Chicken Topping</h3><p class="desc">Topping ayam gurih dengan bumbu meresap. Netto 250 ml.</p><div class="price">Rp45.000 <small>/ kemasan</small></div><a class="order" href="https://wa.me/6285287214070?text=Halo%20J19%2C%20saya%20pesan%20Juicy%20Chicken%20Topping%20250%20ml." target="_blank" rel="noopener">Pesan produk</a></div></article>
+<!-- SNACK -->
+<article class="card" data-category="snack" data-name="biji ketapang keju 150 gram"><div class="photo"><img src="assets/snack-ketapang-keju.jpg" alt="Biji ketapang keju"></div><div class="body"><span class="category">Camilan</span><h3>Biji Ketapang Keju</h3><p class="desc">Camilan tradisional renyah dengan sentuhan rasa keju. Netto 150 gr.</p><div class="price">Rp45.000 <small>/ kemasan</small></div><a class="order" href="https://wa.me/6285287214070?text=Halo%20J19%2C%20saya%20pesan%20Biji%20Ketapang%20Keju%20150%20gr." target="_blank" rel="noopener">Pesan produk</a></div></article>
+<article class="card" data-category="snack" data-name="biji ketapang original"><div class="photo"><img src="assets/snack-biji-ketapang.jpg" alt="Biji ketapang"></div><div class="body"><span class="category">Camilan</span><h3>Biji Ketapang Original</h3><p class="desc">Camilan klasik renyah. Pilihan kemasan 150 gr dan 250 gr.</p><div class="price">Rp30.000 <small>/ 150 gr</small><br>Rp45.000 <small>/ 250 gr</small></div><a class="order" href="https://wa.me/6285287214070?text=Halo%20J19%2C%20saya%20ingin%20pesan%20Biji%20Ketapang%20Original." target="_blank" rel="noopener">Pesan produk</a></div></article>
+<article class="card" data-category="snack" data-name="kentang mustofa 150 gram"><div class="photo"><img src="assets/snack-kentang.jpg" alt="Kentang mustofa"></div><div class="body"><span class="category">Camilan</span><h3>Kentang Mustofa</h3><p class="desc">Kentang renyah dengan perpaduan rasa manis, gurih, dan sedikit pedas. Netto 150 gr.</p><div class="price">Rp45.000 <small>/ kemasan</small></div><a class="order" href="https://wa.me/6285287214070?text=Halo%20J19%2C%20saya%20pesan%20Kentang%20Mustofa%20150%20gr." target="_blank" rel="noopener">Pesan produk</a></div></article>
+<article class="card" data-category="snack" data-name="keju kriuk keju kraux 150 gram"><div class="photo"><img src="assets/snack-biji-ketapang.jpg" alt="Keju kriuk"></div><div class="body"><span class="category">Camilan</span><h3>Keju Kriuk (Keju Kraux)</h3><p class="desc">Stik kriwil keju yang renyah dan gurih. Netto 150 gr.</p><div class="price">Rp45.000 <small>/ kemasan</small></div><a class="order" href="https://wa.me/6285287214070?text=Halo%20J19%2C%20saya%20pesan%20Keju%20Kriuk%20150%20gr." target="_blank" rel="noopener">Pesan produk</a></div></article>
+<article class="card" data-category="snack" data-name="kering tempe teri kacang 150 gram"><div class="photo"><img src="assets/snack-kering-tempe.jpg" alt="Kering tempe teri kacang"></div><div class="body"><span class="category">Camilan</span><h3>Kering Tempe Teri Kacang</h3><p class="desc">Lauk pelengkap renyah dengan tempe, teri, dan kacang. Netto 150 gr.</p><div class="price">Rp25.000 <small>/ kemasan</small></div><a class="order" href="https://wa.me/6285287214070?text=Halo%20J19%2C%20saya%20pesan%20Kering%20Tempe%20Teri%20Kacang%20150%20gr." target="_blank" rel="noopener">Pesan produk</a></div></article>
+<article class="card" data-category="snack" data-name="peyek kacang koin 100 gram"><div class="photo"><div class="placeholder">Peyek Kacang Koin</div></div><div class="body"><span class="category">Camilan</span><h3>Peyek Kacang Koin</h3><p class="desc">Peyek tipis renyah dengan kacang gurih. Netto 100 gr.</p><div class="price">Rp35.000 <small>/ kemasan</small></div><a class="order" href="https://wa.me/6285287214070?text=Halo%20J19%2C%20saya%20pesan%20Peyek%20Kacang%20Koin." target="_blank" rel="noopener">Pesan produk</a></div></article>
+<article class="card" data-category="snack" data-name="dimsum homemade isi 10"><div class="photo"><div class="placeholder">Dimsum Homemade</div></div><div class="body"><span class="category">Camilan</span><h3>Dimsum Homemade</h3><p class="desc">Isi 10 dengan pilihan 3 varian saus.</p><div class="price">Rp40.000 <small>/ paket isi 10</small></div><a class="order" href="https://wa.me/6285287214070?text=Halo%20J19%2C%20saya%20pesan%20Dimsum%20Homemade%20isi%2010." target="_blank" rel="noopener">Pesan produk</a></div></article>
+<article class="card" data-category="snack" data-name="basreng"><div class="photo"><div class="placeholder">Basreng</div></div><div class="body"><span class="category">Camilan</span><h3>Basreng</h3><p class="desc">Camilan basreng khas J19. Hubungi kami untuk pilihan ukuran dan harga terbaru.</p><div class="price">Tanyakan harga</div><a class="order" href="https://wa.me/6285287214070?text=Halo%20J19%2C%20mohon%20info%20harga%20Basreng." target="_blank" rel="noopener">Tanya harga</a></div></article>
+<article class="card" data-category="snack" data-name="tahu bakso"><div class="photo"><div class="placeholder">Tahu Bakso</div></div><div class="body"><span class="category">Camilan</span><h3>Tahu Bakso</h3><p class="desc">Tahu bakso homemade. Hubungi kami untuk pilihan ukuran dan harga terbaru.</p><div class="price">Tanyakan harga</div><a class="order" href="https://wa.me/6285287214070?text=Halo%20J19%2C%20mohon%20info%20harga%20Tahu%20Bakso." target="_blank" rel="noopener">Tanya harga</a></div></article>
+</div><div class="empty" id="empty">Produk tidak ditemukan. Coba kata kunci lain.</div>
+<div class="note">Catatan: Harga mengikuti daftar harga terakhir yang tersedia. Produk yang belum memiliki harga pasti ditandai “Tanyakan harga”. Ketersediaan, stok, dan ongkos kirim dikonfirmasi saat pemesanan melalui WhatsApp.</div>
+<section class="story" id="tentang"><h2>J19 Omah Ngemie’l</h2><p>Dari dapur lokal untuk cita rasa Nusantara. Kami merawat tradisi, meracik inovasi, dan menghadirkan kualitas melalui produk kuliner homemade dengan sentuhan cita rasa kekinian.</p><p style="margin-top:18px"><a class="btn" href="https://wa.me/6285287214070?text=Halo%20J19%20Omah%20Ngemie%E2%80%99l%2C%20saya%20ingin%20melakukan%20pemesanan." target="_blank" rel="noopener">Hubungi & Pesan Sekarang</a></p></section>
+</main><footer><div class="wrap"><strong>J19 OMAH NGEMIE’L</strong><p>Merawat Tradisi • Meracik Inovasi • Menghadirkan Kualitas</p><p>WhatsApp: <a href="https://wa.me/6285287214070">0852-8721-4070</a> · <a href="https://s.id/J19omahngemiel" target="_blank" rel="noopener">Info Center</a> · Instagram: <a href="https://instagram.com/j19omahngemiel" target="_blank" rel="noopener">@j19omahngemiel</a></p><p>© 2026 J19 Omah Ngemie’l. All rights reserved.</p></div></footer>
+<script>
+const buttons=[...document.querySelectorAll('.filter')], cards=[...document.querySelectorAll('.card')], search=document.getElementById('search');let active='semua';
+function apply(){const q=search.value.trim().toLowerCase();let count=0;cards.forEach(c=>{const okCat=active==='semua'||c.dataset.category===active;const okText=!q||(c.dataset.name+' '+c.innerText).toLowerCase().includes(q);c.style.display=okCat&&okText?'flex':'none';if(okCat&&okText)count++});document.getElementById('empty').style.display=count?'none':'block'}
+buttons.forEach(b=>b.addEventListener('click',()=>{buttons.forEach(x=>x.classList.remove('active'));b.classList.add('active');active=b.dataset.filter;apply()}));search.addEventListener('input',apply);
+</script></body></html>
